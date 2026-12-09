@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "twitchchat",
+	"version": "${version}",
+	"name": "Twitch Chat In Game",
+	"description": "Shows your Twitch stream chat inside Minecraft's chat window so you don't have to alt-tab.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.example.twitchchat.TwitchChatMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
